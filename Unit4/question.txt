@@ -1,0 +1,4 @@
+1.write a program httpheader.
+2.briefly describe about the httpprotocol.
+3.list all the httpmethod.Expalin any three with suitable examples.
+4.what is cookies.explain about cookiehandler , cookiesmanager,cookiepolicy, httpcookiesclass.

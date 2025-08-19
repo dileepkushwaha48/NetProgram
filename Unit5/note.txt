@@ -1,0 +1,23 @@
+1.cofiguring the connection.
+ans: when a java program connects with the server(or any internet resource), it needs to cofigure the connection.It means setting up rules like:
+i.should the connection send data?
+     (doOutPut)
+ii.should it read data?
+ (doInPut)
+iii.should it use cached data or fetch fresh data?
+   (doCatches)
+iv.Should it allow user-interaction(Like a pop-up for authentication).
+      (allowUserInteraction)
+v.should it check for the last modified data.
+   (ifModifiedSince) ->TimeStamp
+
+we have 7 methods that allows us configuring the connection.
+a.Protected URL. -> it stores the url value.
+b. Protected Boolean Connected. -> its check the true or false(When connection is establishes or not.)
+c. Protected Boolean doInput. 
+d. Protected Boolean doOutPut.
+e. Protected Boolean useCaches.
+f. Protected Boolean allowUserInteraction.
+g. Protected Boolean ifModifiedSince.
+
+useCaches:-> it allows us ot retrive fresh data or use cached data.

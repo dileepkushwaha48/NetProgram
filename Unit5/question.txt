@@ -1,0 +1,14 @@
+1.what is the url? what are the components of url.
+2.write a program to downward page and reads its properties.
+3.what is url connection ? explain the basic steps to use the url connection class and write a suitables program sample.
+4.how do you read data from server? explain with examples.
+5.mention the methods to retrieve specific mime headersfield.write a program to read urlshowing methods to print their content type,content length,encoding,dateoflastmodification,expiritationdate and current date.
+6.how can be retrieve arbitrary headerfields?
+7.write about web catches for java.
+8.write short notes on.
+a.web catches for java.
+b.protected instance fields in urlconnection class.
+c.protected url , connected, allowuserinterecations.
+9.explain about the security concedration for urlconnection.
+10.what is proxy and streaming mode.
+

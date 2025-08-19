@@ -7,7 +7,7 @@ public class int4and6Address {
     public static void main(String[] args) throws Exception {
         InetAddress  address1 = Inet4Address.getByName("www.google.com");
         System.out.println("IPv4 address: " + address1.getHostAddress());
-        System.out.println("Is IPv4 " + (address1 instanceof InetAddress));
+        System.out.println("Is IPv4 " + (address1 instanceof Inet4Address));
 
 
         // inet6address"

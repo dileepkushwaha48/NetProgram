@@ -1,0 +1,11 @@
+1.define url class.write a program to show the parts of the url.
+2.define url connection class.write a program to read header using headerspaceinmethod.
+3.difference between uri and url class with examples.
+4.explain about url and relative url. 
+5. write a program to demonstarte the proxy class and the proxy selector class.
+6.write a program to demonstarte authontacated class.
+7.brifly describe about the uri class.write a program to concratic uri.
+8. how to achieve  the url incoder and decoder.explain with examples.
+9.describe about different methods available in url class.
+10.describe about different methods available in uri class.
+11.write a code to demonstarte the authontacated class, password authontacated class, and the jpassword field class.

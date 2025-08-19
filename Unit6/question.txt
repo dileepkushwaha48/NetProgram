@@ -1,0 +1,12 @@
+1.write a program in java that allows reading from servers using socket.
+2.write a program in java that allows writing to servers using socket.
+3.write a program in java that findsout which of the first 1024 ports same to hosting tcp server on a specified host.
+
+exercise.
+1.what is socket? how do you read from server with sockets.
+2.explain with approprite example for writting to server with sockets.
+3.list and explain the basic constructors of sucket class.
+4.write about socket addresses and proxy servers.
+5.how can you get information about a socket?list its method and explain.
+6.explain in details about the socket options.
+7.write and explain showing connecting to whowhich server.

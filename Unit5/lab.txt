@@ -1,0 +1,4 @@
+1.Using urlconnection object write a program in java that reads data from server.
+2.Write a program in java demonstarte use of method like(getContentType,getContentLength,getDate, getExpiration and getlastModified.).
+3.write a program to retrieve arbirtary headerfields.
+4.write a program to demonstate use of ifmodiefiedsince and usecaches.

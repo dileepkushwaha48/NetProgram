@@ -1,0 +1,2 @@
+
+            int responseCode = conn.getResponseCode();
